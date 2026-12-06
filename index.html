@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Instagram 海外社媒实战学习课程</title>
+    <meta
+      name="description"
+      content="面向零基础用户的 Instagram 海外精准付费投流获客实战课程 PWA：拒绝 Boost 30% 苹果税、九宫格门面、Reels 与 4:5 轮播、Click-to-IG DM + ManyChat 自动筛客与 30 天实盘复盘。"
+    />
+    <meta name="theme-color" content="#ffffff" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="IG实战课程" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png" />
+    <script>
+      (function () {
+        try {
+          var raw = localStorage.getItem('ig-overseas-course-v1');
+          if (raw) {
+            var parsed = JSON.parse(raw);
+            if (parsed && parsed.theme === 'dark') {
+              document.documentElement.classList.add('dark');
+              var meta = document.querySelector('meta[name="theme-color"]');
+              if (meta) meta.setAttribute('content', '#0f1014');
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/instagram-overseas-course/assets/index-DK1U_57I.js"></script>
+    <link rel="stylesheet" crossorigin href="/instagram-overseas-course/assets/index-C--MiI7K.css">
+  <link rel="manifest" href="/instagram-overseas-course/manifest.webmanifest"></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
